@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Health Care Blog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      .logo {
+        width: 50px;
+        height: 50px;
+        color: black;
+        margin-left: 2;
+      }
+      .myimg {
+        width: 80px;
+        height: 45px;
+      }
+      .navbar-brand {
+        margin-left: 40px;
+      }
+      .no-hover-black {
+        color: black;
+      }
+      .no-hover-black:hover {
+        color: black;
+      }
+      .blog-card {
+        background-color: #ffffff;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      }
+      .blog-title {
+        color: #01707f;
+        font-weight: bold;
+      }
+      .blog-content {
+        color: #444;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #01707f;">
+      <div class="container-fluid">
+        <div class="logo">
+          <img class="myimg" src="{{url_for('static',filename='img2.png')}}">
+        </div>
+        <a class="navbar-brand" href="#">Health Center</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="/index">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/contact">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/developer">Seasonal_Disease</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/blog">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/top_diseases">Top_Diseases</a>
+          </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search">
+            <button class="btn bg-white" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+      <h1 class="text-center mb-4" style="color:#01707f;">Health & AI Doctor Blog</h1>
+
+      <div class="blog-card">
+        <h3 class="blog-title">The Future of AI in Healthcare</h3>
+        <p class="blog-content">
+          Artificial Intelligence is revolutionizing the way we approach diagnosis and treatment. With accurate prediction systems, AI can detect symptoms, suggest medications, and even personalize workouts and diets.
+        </p>
+      </div>
+
+      <div class="blog-card">
+        <h3 class="blog-title">Building an AI Doctor Using Python</h3>
+        <p class="blog-content">
+          Our health center application uses a trained machine learning model to predict diseases based on user-input symptoms. It leverages a support vector classifier trained on over 130 diseases with multiple symptom combinations.
+        </p>
+      </div>
+
+      <div class="blog-card">
+        <h3 class="blog-title">Importance of Early Disease Detection</h3>
+        <p class="blog-content">
+          Early detection not only increases survival chances but also reduces treatment costs. Our AI system allows users to input symptoms and instantly receive suggestions about potential diseases, medications, and precautions.
+        </p>
+      </div>
+
+      <div class="blog-card">
+        <h3 class="blog-title">Diet and Fitness in Disease Recovery</h3>
+        <p class="blog-content">
+          A well-planned diet and exercise routine play a vital role in preventing and managing illnesses. Our AI system also recommends healthy lifestyle choices tailored to your predicted condition.
+        </p>
+      </div>
+
+      <div class="blog-card">
+        <h3 class="blog-title">How We Built Our AI Doctor</h3>
+        <p class="blog-content">
+          From data preprocessing to training a classifier, the project used real-world medical data and converted it into an interactive web application using Flask, HTML, and Bootstrap. We also included modals to present disease descriptions, precautions, medications, and more.
+        </p>
+      </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
